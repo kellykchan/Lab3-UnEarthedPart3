@@ -1,24 +1,21 @@
-# Web Development Lab 2 - *UnEarthed Part2*
+# Web Development Lab 3 - *UnEarthed Part3*
 
 Submitted by: **Kelly Chan**
 
 This web app: **What should you get for someone who has everything (can't relate)? What about someone who hates stuff? Unearthed has your answer: it's a crowdsourced repo of great gift ideas for different kinds of people. Browse gifts by intended audience, price point, or category, or upload your own gift ideas!**
 
-Time spent: **1** hour spent in total
+Time spent: **1.5** hour spent in total
 
 ## Required Features
 
 The following **required** functionality is completed:
 
-- [X] A Postgres database is created to store the data for the web app.
-- [X] The server creates at least one new table in the Postgres database.
-- [X] The server populates the table with rows of data.
-- [X] The server is connected to a Postgres database.
-- [X] The server queries the table to insert and retrieve data.
-
-The following **optional** features are implemented:
-
-- [X] The web app is appropriately styled using Picocss
+- [X] The web app uses React to display data from the API.
+- [X] The web app is connected to a PostgreSQL database with an appropriately structured gifts table.
+- [X] The web app displays the title and logo of UnEarthed.
+- [X] The web app displays a list of gifts that have been submitted, including at least the name, price point, audience, and image.
+- [X] The user can click on each item in the list to see a detail view of it, including all database fields.
+- [X] Each gift detail page has its own unique URL.
 
 ## Video Walkthrough
 
